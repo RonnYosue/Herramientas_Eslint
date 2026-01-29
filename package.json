@@ -1,0 +1,13 @@
+{
+  "name": "eslint-ejemplo",
+  "version": "1.0.0",
+  "description": "Ejemplo de uso de ESLint para evaluar calidad de código",
+  "main": "index.js",
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.1"
+  }
+}
